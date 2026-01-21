@@ -1,0 +1,6 @@
+streamlit
+qrcode
+pillow
+cryptography
+opencv-python-headless
+numpy
